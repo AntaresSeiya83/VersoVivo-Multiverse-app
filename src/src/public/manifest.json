@@ -1,0 +1,18 @@
+{
+  "name": "VersoVivo — Scrittura e Editing Poetico AI",
+  "short_name": "VersoVivo",
+  "description": "Scrivi poesie da zero, rifiniscile con il tuo Editor AI e sfogliale come un libro.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F4",
+  "theme_color": "#2B3A4A",
+  "lang": "it",
+  "icons": [
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
